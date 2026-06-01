@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Stormwind",
+    "image": "Stormwind.webp",
+    "x": 907,
+    "y": 565
+  },
+  {
+    "id": 2,
+    "name": "Orgrimmar",
+    "image": "orgrimmar.webp",
+    "x": 352,
+    "y": 357
+  },
+  {
+    "id": 3,
+    "name": "Ironforge",
+    "image": "ironforge.webp",
+    "x": 944,
+    "y": 427
+  },
+  {
+    "id": 4,
+    "name": "Darnassus",
+    "image": "Darnassus.webp",
+    "x": 123,
+    "y": 91
+  },
+  {
+    "id": 5,
+    "name": "Undercity",
+    "image": "undercity.webp",
+    "x": 923,
+    "y": 203
+  },
+  {
+    "id": 6,
+    "name": "Booty Bay",
+    "image": "booty_bay.webp",
+    "x": 917,
+    "y": 773
+  },
+  {
+    "id": 7,
+    "name": "Goldshire Inn",
+    "image": "goldshire_inn.webp",
+    "x": 928,
+    "y": 589
+  },
+  {
+    "id": 8,
+    "name": "Stratholme",
+    "image": "stratholme.webp",
+    "x": 1074,
+    "y": 144
+  },
+  {
+    "id": 9,
+    "name": "Thelsamar",
+    "image": "thelsamar.webp",
+    "x": 1038,
+    "y": 443
+  },
+  {
+    "id": 10,
+    "name": "Menethil Harbor",
+    "image": "Menethil_Harbor.webp",
+    "x": 960,
+    "y": 377
+  },
+  {
+    "id": 11,
+    "name": "Darnassus Temple",
+    "image": "Darnassus_1.webp",
+    "x": 139,
+    "y": 87
+  },
+  {
+    "id": 12,
+    "name": "Ungoro Crater",
+    "image": "ungoro_crater.webp",
+    "x": 256,
+    "y": 640
+  },
+  {
+    "id": 13,
+    "name": "Diremaul",
+    "image": "diremaul.webp",
+    "x": 171,
+    "y": 555
+  }
+]
